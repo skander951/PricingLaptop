@@ -1,0 +1,33 @@
+{
+    "model_name": "dt",
+    "train_metrics": {
+        "MAE": 0.3343393026868385,
+        "RMSE": 0.5072930337557197,
+        "R2": 0.7426537779029183
+    },
+    "eval_metrics": {
+        "MAE": 0.32632578469900836,
+        "RMSE": 0.46451990345765515,
+        "R2": 0.7095287499883379
+    },
+    "test_metrics": {
+        "MAE": 0.3475894706965663,
+        "RMSE": 0.5106274519109105,
+        "R2": 0.6992442841255562,
+        "prediction_time_sec": 0.003564596176147461
+    },
+    "model_params": {
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 20,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+    }
+}

@@ -1,0 +1,191 @@
+Company,TypeName,Inches,Ram,OS,Weight,Price_euros,Screen,Touchscreen,IPSpanel,RetinaDisplay,CPU_company,CPU_freq,CPU_model,PrimaryStorage,SecondaryStorage,PrimaryStorageType,SecondaryStorageType,GPU_company,GPU_model,ScreenArea
+Asus,Gaming,17.3,24,Windows,4.33,1269.0,Full HD,Yes,Yes,No,Intel,2.6,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,17.3,8,Windows,2.65,544.15,Standard,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Intel,Intel Integrated,1440000
+Asus,Notebook,15.6,8,Windows,2.0,581.9,Standard,No,No,No,Intel,1.1,Pentium,128,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,17.3,6,Windows,2.71,699.0,Full HD,No,Yes,No,Intel,2.5,i5,2048,0,HDD,No,AMD,AMD Radeon,2073600
+Dell,Notebook,15.6,12,Windows,2.3,713.07,Standard,No,No,No,Intel,2.7,i7,1024,0,HDD,No,Intel,Intel Integrated,1049088
+HP,Notebook,15.6,4,Windows,1.91,488.99,Full HD,No,No,No,AMD,3.0,Other,256,0,SSD,No,AMD,AMD Radeon,2073600
+Apple,Ultrabook,12.0,8,MacOS,0.92,1300.0,Standard,No,Yes,Yes,Intel,1.1,Core M,256,0,Flash Storage,No,Intel,Intel Integrated,3317760
+Dell,Notebook,15.6,4,Linux,1.93,869.0,Standard,No,No,No,Intel,2.6,i5,500,0,HDD,No,Intel,Intel Integrated,1049088
+HP,Notebook,15.6,8,Windows,1.84,1219.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Ultrabook,15.6,16,Windows,1.63,1468.0,Full HD,No,No,No,Intel,2.7,i7,512,0,SSD,No,Nvidia,Other,2073600
+HP,Notebook,15.6,8,Windows,2.1,879.0,Full HD,No,No,No,Intel,1.6,i5,256,0,SSD,No,Nvidia,Other,2073600
+Toshiba,Notebook,13.3,8,Windows,1.05,1672.0,Full HD,No,Yes,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Ultrabook,14.0,16,Windows,1.1,1900.0,Full HD,No,No,No,Intel,2.7,i7,512,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Gaming,15.6,8,Windows,2.56,879.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,NVIDIA GTX,2073600
+Dell,Gaming,17.3,16,Windows,4.42,3012.77,Full HD,No,Yes,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Toshiba,Notebook,13.3,8,Windows,1.5,973.0,Full HD,No,Yes,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,2,Windows,2.2,379.0,Standard,No,No,No,Intel,1.6,Celeron,500,0,HDD,No,Intel,Intel Integrated,1049088
+Acer,Notebook,15.6,8,Linux,2.4,779.0,Full HD,No,No,No,Intel,2.8,i7,1024,0,HDD,No,Nvidia,NVIDIA GTX,2073600
+Lenovo,Gaming,15.6,16,Windows,3.2,1499.0,Full HD,No,Yes,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Asus,Notebook,15.6,4,Windows,2.0,449.0,Standard,No,No,No,Intel,1.1,Pentium,1024,0,HDD,No,Intel,Intel Integrated,1049088
+HP,Notebook,14.0,8,Windows,1.48,1292.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Notebook,15.6,8,Linux,2.3,597.0,Full HD,No,No,No,Intel,2.4,i3,1024,0,HDD,No,Nvidia,Other,2073600
+Dell,Workstation,17.3,16,Windows,3.42,2884.86,Full HD,No,No,No,Intel,2.9,i7,256,0,SSD,No,Nvidia,NVIDIA Quadro,2073600
+HP,Notebook,15.6,6,Windows,2.04,579.0,Standard,No,No,No,Intel,2.7,i7,1024,0,HDD,No,Intel,Intel Integrated,1049088
+Lenovo,Ultrabook,14.0,4,Windows,1.7,1096.0,Full HD,No,No,No,Intel,2.3,i5,180,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,4,No OS,1.9,252.36,Standard,No,No,No,Intel,1.1,Celeron,1024,0,HDD,No,Intel,Intel Integrated,1049088
+Dell,Ultrabook,15.6,16,Windows,1.88,1607.96,Full HD,No,No,No,Intel,1.9,i7,512,256,SSD,SSD,Intel,Intel Integrated,2073600
+MSI,Gaming,15.6,8,Windows,2.4,1142.8,Full HD,No,No,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Lenovo,Notebook,13.3,8,Windows,1.4,949.0,Full HD,No,Yes,No,Intel,2.4,i3,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Gaming,17.3,12,Windows,3.35,1999.0,Full HD,No,No,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,15.6,8,Windows,2.31,1165.0,Full HD,No,No,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Acer,Notebook,15.6,8,Windows,2.2,659.0,Standard,No,No,No,AMD,2.7,Other,256,0,SSD,No,AMD,AMD Radeon,1049088
+HP,Notebook,15.6,8,Windows,1.84,2103.34,Full HD,No,No,No,Intel,2.4,i5,256,500,SSD,HDD,Intel,Intel Integrated,2073600
+Asus,2 in 1 Convertible,13.3,8,Windows,1.1,1358.0,Full HD,Yes,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,8,Windows,2.29,459.0,Standard,No,No,No,Intel,2.3,i3,1024,0,HDD,No,Intel,Intel Integrated,1049088
+Asus,Gaming,17.3,12,Windows,2.2,1369.9,Full HD,No,No,No,Intel,2.5,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Google,Ultrabook,12.3,8,Chrome OS,1.1,1275.0,Standard,Yes,No,No,Intel,1.2,i5,128,0,SSD,No,Intel,Intel Integrated,3840000
+HP,Notebook,13.3,4,Windows,1.32,699.0,Full HD,No,Yes,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,2 in 1 Convertible,17.3,12,Windows,2.77,999.0,Full HD,Yes,No,No,Intel,1.6,i5,1024,0,HDD,No,Nvidia,Other,2073600
+HP,Notebook,13.3,4,Windows,1.49,675.0,Full HD,No,Yes,No,Intel,1.6,i5,500,0,HDD,No,Intel,Intel Integrated,2073600
+HP,Notebook,15.6,4,Windows,1.86,438.69,Standard,No,No,No,Intel,2.0,i3,500,0,HDD,No,AMD,AMD Radeon,1049088
+Dell,Ultrabook,13.3,8,Windows,1.21,1629.0,Full HD,No,Yes,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Toshiba,Ultrabook,14.0,4,Windows,1.25,1090.0,Standard,No,No,No,Intel,2.5,i5,128,0,SSD,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,17.3,6,Windows,2.8,719.0,Standard,No,No,No,Intel,2.5,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,1440000
+Dell,Notebook,15.6,8,Windows,1.93,1369.0,Full HD,No,No,No,Intel,2.8,i7,256,0,SSD,No,Nvidia,Other,2073600
+Acer,Netbook,11.6,4,Chrome OS,1.25,297.0,Standard,No,Yes,No,Intel,1.6,Celeron,32,0,Flash Storage,No,Intel,Intel Integrated,1049088
+Dell,Notebook,15.6,8,Windows,2.33,899.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,AMD,AMD Radeon,2073600
+Mediacom,2 in 1 Convertible,11.6,4,Windows,1.16,299.0,Full HD,Yes,Yes,No,Intel,1.1,Celeron,32,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,8,No OS,2.2,499.0,Standard,No,No,No,Intel,2.0,i3,256,0,SSD,No,Nvidia,Other,1049088
+Asus,Gaming,17.3,8,Windows,3.0,1187.0,Full HD,No,No,No,Intel,2.8,i7,1024,0,HDD,No,Nvidia,NVIDIA GTX,2073600
+Asus,Notebook,15.6,4,Windows,2.0,349.0,Standard,No,No,No,AMD,1.8,Other,500,0,HDD,No,AMD,AMD Radeon,1049088
+Lenovo,Notebook,15.6,4,Windows,2.2,419.0,Standard,No,No,No,Intel,1.1,Celeron,500,0,HDD,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,15.6,4,Windows,2.3,977.0,Full HD,No,Yes,No,Intel,2.3,i5,1024,0,HDD,No,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,13.3,4,Windows,1.49,754.0,Full HD,No,Yes,No,Intel,1.6,i5,500,0,HDD,No,Intel,Intel Integrated,2073600
+HP,Ultrabook,12.5,8,Windows,1.09,3100.0,4K Ultra HD,Yes,No,No,Intel,1.2,Core M,240,0,SSD,No,Intel,Intel Integrated,8294400
+HP,Notebook,15.6,8,Windows,1.84,1304.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,15.6,16,Windows,2.1,1159.0,Full HD,No,No,No,Intel,1.8,i7,512,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Notebook,14.0,4,Windows,1.5,286.0,Standard,No,No,No,Intel,1.1,Celeron,32,0,Flash Storage,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,17.3,4,Windows,2.8,489.0,Standard,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Intel,Intel Integrated,1440000
+Dell,Ultrabook,13.3,8,Windows,1.2,1449.9,Full HD,No,No,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+MSI,Gaming,15.6,8,Windows,2.2,1199.0,Full HD,No,No,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,14.0,8,Windows,1.43,1513.0,Full HD,No,No,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,4,Windows,2.18,547.0,Standard,No,No,No,Intel,2.4,i3,128,0,SSD,No,Intel,Intel Integrated,1049088
+HP,Notebook,17.3,8,Windows,2.5,928.0,Full HD,No,No,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Gaming,17.3,8,Windows,3.0,938.0,Full HD,No,No,No,Intel,2.5,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Dell,Notebook,15.6,8,Linux,2.2,647.0,Full HD,No,No,No,Intel,1.6,i5,1024,0,HDD,No,AMD,AMD Radeon,2073600
+Samsung,2 in 1 Convertible,15.0,16,Windows,1.71,1799.0,Full HD,Yes,No,No,Intel,2.7,i7,256,0,SSD,No,AMD,AMD Radeon,2073600
+MSI,Gaming,15.6,8,Windows,2.2,997.9,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,NVIDIA GTX,2073600
+Lenovo,Notebook,15.6,4,No OS,2.2,467.0,Full HD,No,No,No,Intel,2.5,i5,1024,0,HDD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,16,Windows,1.93,1426.66,Full HD,No,No,No,Intel,2.6,i5,512,0,SSD,No,Intel,Intel Integrated,2073600
+HP,2 in 1 Convertible,13.3,8,Windows,1.58,836.6,Standard,Yes,Yes,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,1049088
+Asus,Notebook,15.6,4,Linux,2.0,559.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Gaming,17.3,16,Windows,4.0,1900.0,Full HD,No,Yes,No,Intel,2.6,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,17.3,4,Windows,2.71,439.0,Full HD,No,No,No,AMD,2.5,Other,500,0,HDD,No,AMD,AMD Radeon,2073600
+Vero,Notebook,13.3,4,Windows,1.35,196.0,Full HD,No,No,No,Intel,1.44,Atom,32,0,Flash Storage,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,4,Windows,2.4,609.0,Full HD,No,No,No,Intel,2.5,i5,1024,0,HDD,No,Nvidia,Other,2073600
+MSI,Gaming,17.3,8,Windows,2.7,1348.48,Full HD,No,No,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Lenovo,Notebook,14.0,2,Windows,1.42,249.0,Standard,No,No,No,Intel,1.6,Celeron,32,0,Flash Storage,No,Intel,Intel Integrated,1049088
+Dell,Notebook,15.6,8,Windows,2.36,979.0,Full HD,No,No,No,Intel,1.8,i7,128,1024,SSD,HDD,AMD,AMD Radeon,2073600
+Lenovo,Ultrabook,15.6,6,Windows,1.54,831.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,Nvidia,Other,2073600
+HP,Ultrabook,15.6,4,Windows,1.91,499.0,Full HD,No,No,No,AMD,3.0,Other,256,0,SSD,No,AMD,AMD Radeon,2073600
+Dell,Notebook,15.6,4,Windows,2.2,776.0,Full HD,No,No,No,Intel,1.6,i5,1024,0,HDD,No,AMD,AMD Radeon,2073600
+Asus,Notebook,15.6,4,Windows,1.86,419.0,Standard,No,No,No,Intel,1.1,Celeron,128,0,SSD,No,Intel,Intel Integrated,1049088
+HP,Notebook,13.3,8,Windows,1.49,959.0,Full HD,No,No,No,Intel,1.6,i5,512,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,15.6,4,Windows,2.1,469.0,Full HD,No,No,No,Intel,2.0,i3,1024,0,HDD,No,AMD,AMD Radeon,2073600
+HP,Notebook,15.6,4,Windows,2.1,347.0,Standard,No,No,No,Intel,1.6,Celeron,500,0,HDD,No,Intel,Intel Integrated,1049088
+Asus,Gaming,17.3,8,Windows,2.73,1770.0,Full HD,No,Yes,No,Intel,2.5,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Lenovo,Notebook,15.6,4,Windows,2.05,685.0,Full HD,No,No,No,Intel,1.6,i5,500,0,HDD,No,Intel,Intel Integrated,2073600
+Dell,2 in 1 Convertible,13.3,8,Windows,1.24,1813.0,Quad HD+,Yes,No,No,Intel,1.2,i5,256,0,SSD,No,Intel,Intel Integrated,5760000
+Toshiba,Ultrabook,14.0,8,Windows,1.47,1725.0,Full HD,No,Yes,No,Intel,2.6,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Notebook,15.6,8,Windows,2.3,590.0,Full HD,No,No,No,Intel,2.5,i5,128,0,HDD,No,Intel,Intel Integrated,2073600
+HP,Notebook,13.3,8,Windows,1.49,960.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Netbook,11.6,2,Windows,1.1,245.0,Standard,No,No,No,Intel,1.1,Celeron,32,0,Flash Storage,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,14.0,8,Windows,1.75,1116.02,Full HD,No,Yes,No,Intel,1.6,i5,256,0,SSD,No,AMD,AMD Radeon,2073600
+Lenovo,2 in 1 Convertible,14.0,8,Windows,1.36,1637.0,Standard,Yes,Yes,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,3686400
+Asus,Notebook,17.3,8,Windows,2.1,1145.0,Full HD,No,No,No,Intel,1.8,i7,128,1024,SSD,HDD,Nvidia,Other,2073600
+Dell,Ultrabook,14.0,8,Windows,1.36,1639.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+MSI,Gaming,15.6,16,Windows,2.2,1299.0,Full HD,No,No,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Lenovo,Notebook,14.0,8,Windows,1.65,1465.0,Full HD,No,No,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,4,Windows,2.3,585.0,Full HD,No,No,No,Intel,2.5,i5,500,0,HDD,No,AMD,AMD Radeon,2073600
+Asus,Gaming,17.3,16,Windows,3.0,1591.0,Full HD,No,No,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Acer,Notebook,15.6,4,Windows,2.2,682.0,Full HD,No,Yes,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,4,Windows,1.8,829.0,Full HD,No,No,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,14.0,8,Windows,1.5,1099.0,Full HD,No,Yes,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,Other,2073600
+Asus,Gaming,17.3,16,Windows,2.9,1407.0,Full HD,No,No,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Dell,Notebook,15.6,4,Linux,2.18,569.0,Full HD,No,No,No,Intel,2.5,i5,128,0,SSD,No,AMD,AMD Radeon,2073600
+Dell,Gaming,17.3,32,Windows,4.36,3659.4,4K Ultra HD,No,No,No,Intel,2.8,i7,1024,1024,SSD,HDD,Nvidia,NVIDIA GTX,8294400
+HP,Ultrabook,12.5,4,Windows,1.26,1539.0,Full HD,No,No,No,Intel,2.5,i5,500,0,HDD,No,Intel,Intel Integrated,2073600
+Dell,Gaming,17.3,16,Windows,4.36,2758.0,Standard,No,No,No,Intel,2.7,i7,512,1024,SSD,HDD,Nvidia,NVIDIA GTX,3686400
+Dell,Ultrabook,13.3,8,Windows,1.21,1649.0,Full HD,No,Yes,No,Intel,1.8,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,17.3,4,Windows,2.5,699.0,Full HD,No,Yes,No,Intel,2.0,i3,256,0,SSD,No,AMD,AMD Radeon,2073600
+HP,Ultrabook,12.5,4,Windows,1.26,1559.0,Standard,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,1049088
+Asus,Gaming,15.6,8,Windows,2.5,999.0,Full HD,No,No,No,Intel,2.8,i7,256,0,SSD,No,Nvidia,NVIDIA GTX,2073600
+Lenovo,2 in 1 Convertible,11.3,8,Windows,1.1,1299.0,Full HD,Yes,Yes,No,Intel,1.2,Core M,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,4,No OS,1.85,403.5,Full HD,No,No,No,Intel,2.0,i3,128,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,4,Windows,1.8,309.0,Standard,No,No,No,Intel,1.6,Celeron,500,0,HDD,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,15.6,8,Windows,2.2,899.0,Full HD,No,No,No,Intel,2.7,i7,1024,0,HDD,No,Nvidia,Other,2073600
+Dell,Notebook,15.6,8,Windows,2.33,844.0,Full HD,No,No,No,Intel,1.6,i5,128,1024,SSD,HDD,AMD,AMD Radeon,2073600
+MSI,Gaming,17.3,16,Windows,2.43,1948.99,Full HD,No,Yes,No,Intel,2.6,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Acer,Notebook,15.6,4,Windows,2.1,395.0,Standard,No,No,No,AMD,3.0,Other,1024,0,HDD,No,AMD,AMD Radeon,1049088
+Dell,2 in 1 Convertible,13.3,16,Windows,1.22,1649.0,Full HD,Yes,No,No,Intel,1.3,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,2 in 1 Convertible,15.6,8,Windows,2.3,1094.0,Full HD,Yes,Yes,No,Intel,2.7,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Ultrabook,15.6,16,Windows,1.5,1262.0,Full HD,No,No,No,Intel,1.8,i7,256,1024,SSD,HDD,Nvidia,Other,2073600
+Asus,Gaming,17.3,16,Windows,3.25,2199.0,Full HD,No,Yes,No,AMD,3.0,Ryzen,256,1024,SSD,HDD,AMD,AMD Radeon,2073600
+Dell,Notebook,15.6,8,Windows,2.2,985.0,Full HD,No,No,No,Intel,1.8,i7,128,2048,SSD,HDD,AMD,AMD Radeon,2073600
+Dell,2 in 1 Convertible,12.5,8,Windows,1.34,1670.0,Full HD,Yes,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,4,No OS,2.2,444.0,Full HD,No,No,No,Intel,2.0,i3,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,Notebook,17.3,4,Windows,2.8,470.34,Standard,No,No,No,Intel,1.1,Pentium,1024,0,HDD,No,Nvidia,Other,1049088
+HP,Notebook,15.6,4,Windows,2.1,398.0,Full HD,No,No,No,AMD,2.5,Other,1024,0,HDD,No,AMD,AMD Radeon,2073600
+HP,Notebook,15.6,4,Windows,2.04,742.0,Standard,No,No,No,Intel,2.5,i5,500,0,HDD,No,Intel,Intel Integrated,1049088
+Dell,Notebook,15.6,8,Windows,2.06,1749.0,4K Ultra HD,Yes,No,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,NVIDIA GTX,8294400
+HP,Ultrabook,13.3,16,Windows,1.16,1965.0,Quad HD+,Yes,Yes,No,Intel,1.2,Core M,512,0,SSD,No,Intel,Intel Integrated,5760000
+Lenovo,Notebook,17.3,4,Windows,2.8,379.0,Standard,No,No,No,AMD,2.2,Other,500,0,HDD,No,AMD,AMD Radeon,1440000
+HP,Notebook,17.3,8,Windows,2.63,1080.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,Other,2073600
+Acer,Notebook,15.6,4,Windows,2.1,451.0,Standard,No,No,No,AMD,3.0,Other,256,0,SSD,No,AMD,AMD Radeon,1049088
+Lenovo,Notebook,15.6,4,Windows,2.2,468.0,Full HD,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Nvidia,Other,2073600
+Lenovo,2 in 1 Convertible,13.9,16,Windows,1.4,2099.0,4K Ultra HD,Yes,Yes,No,Intel,1.8,i7,512,0,SSD,No,Intel,Intel Integrated,8294400
+Dell,Notebook,15.6,8,Windows,1.9,1377.0,Full HD,No,No,No,Intel,2.8,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Asus,2 in 1 Convertible,13.3,8,Windows,1.1,1499.0,Full HD,Yes,No,No,Intel,1.8,i7,512,512,SSD,SSD,Intel,Intel Integrated,2073600
+Dell,Ultrabook,13.3,8,Windows,1.41,949.0,Full HD,No,No,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,15.6,4,Windows,1.86,469.0,Full HD,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,8,Windows,2.0,1829.0,Full HD,No,No,No,Intel,2.8,i7,256,0,SSD,No,Nvidia,NVIDIA GTX,2073600
+Asus,Gaming,15.6,16,Windows,2.2,2449.0,Full HD,No,No,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,2 in 1 Convertible,13.3,8,Windows,1.29,1499.0,4K Ultra HD,Yes,Yes,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,8294400
+Lenovo,Notebook,15.6,4,Windows,2.2,349.0,Full HD,No,No,No,Intel,1.1,Pentium,128,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,4,Linux,2.2,274.9,Standard,No,No,No,Intel,1.6,Celeron,500,0,HDD,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,15.6,8,Windows,2.3,850.66,Full HD,No,Yes,No,Intel,2.5,i5,1024,0,HDD,No,Intel,Intel Integrated,2073600
+Asus,Ultrabook,15.6,8,Windows,1.7,977.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,Other,2073600
+Lenovo,Notebook,15.6,4,Windows,2.19,298.0,Standard,No,No,No,AMD,2.0,Other,500,0,HDD,No,AMD,AMD Radeon,1049088
+Acer,Notebook,15.6,8,Windows,2.4,799.0,Full HD,No,No,No,Intel,2.5,i5,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Ultrabook,12.5,8,Windows,1.26,1349.0,Full HD,No,No,No,Intel,2.5,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,2 in 1 Convertible,14.0,16,Windows,1.38,1749.0,Full HD,Yes,No,No,Intel,2.7,i7,512,0,SSD,No,Intel,Intel Integrated,2073600
+HP,2 in 1 Convertible,13.3,4,Windows,1.28,1799.0,Full HD,Yes,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Gaming,15.6,8,Windows,2.5,1189.0,Full HD,No,Yes,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+HP,Notebook,13.3,4,Windows,1.49,726.0,Full HD,No,Yes,No,Intel,1.6,i5,128,0,SSD,No,Intel,Intel Integrated,2073600
+Acer,Notebook,15.6,4,Windows,2.4,450.0,Standard,No,No,No,Intel,2.0,i3,500,0,HDD,No,Intel,Intel Integrated,1049088
+Acer,2 in 1 Convertible,13.3,8,Windows,1.6,999.0,Full HD,Yes,Yes,No,Intel,1.6,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,13.3,8,Windows,1.16,1699.0,Quad HD+,Yes,No,No,Intel,1.1,Core M,256,0,SSD,No,Intel,Intel Integrated,5760000
+Lenovo,Notebook,15.6,4,No OS,2.2,469.0,Full HD,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Intel,Intel Integrated,2073600
+HP,Notebook,15.6,4,Windows,1.86,398.49,Full HD,No,No,No,AMD,2.5,Other,256,0,SSD,No,AMD,AMD Radeon,2073600
+HP,Netbook,12.5,8,Windows,1.26,1669.0,Full HD,No,No,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,2 in 1 Convertible,13.3,16,Windows,1.3,1799.0,Quad HD+,Yes,Yes,No,Intel,2.2,i7,1024,0,SSD,No,Intel,Other,5760000
+Dell,Ultrabook,12.5,4,Windows,1.5,1166.97,Standard,No,No,No,Intel,2.3,i3,128,0,SSD,No,Intel,Intel Integrated,1049088
+Toshiba,Ultrabook,13.3,8,Windows,1.2,1363.0,Full HD,No,No,No,Intel,2.5,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Workstation,15.6,8,Windows,2.67,1925.0,Full HD,No,No,No,Intel,2.8,i7,512,0,SSD,No,Nvidia,NVIDIA Quadro,2073600
+Asus,Gaming,17.3,8,Windows,3.0,1168.0,Full HD,No,No,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Asus,Notebook,15.6,4,Windows,2.0,586.19,Standard,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,1049088
+HP,Ultrabook,14.0,8,Windows,1.48,2089.0,Full HD,No,No,No,Intel,2.7,i7,512,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Ultrabook,13.3,8,Windows,1.39,1149.0,Quad HD+,Yes,No,No,Intel,2.7,i7,256,0,SSD,No,Intel,Intel Integrated,5760000
+Dell,Notebook,15.6,8,Linux,2.32,589.52,Standard,No,No,No,Intel,2.5,i5,1024,0,HDD,No,AMD,AMD Radeon,1049088
+HP,Notebook,15.6,4,Windows,1.86,398.99,Full HD,No,No,No,Intel,1.6,Pentium,256,0,SSD,No,Intel,Intel Integrated,2073600
+Dell,Notebook,15.6,4,Linux,2.25,465.62,Standard,No,No,No,Intel,2.0,i3,1024,0,HDD,No,AMD,AMD Radeon,1049088
+Lenovo,Gaming,15.6,8,Windows,3.2,1399.0,Full HD,No,Yes,No,Intel,2.8,i7,256,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Acer,Netbook,11.6,2,Chrome OS,1.3,174.0,Standard,No,No,No,Intel,1.5,Celeron,32,0,SSD,No,Intel,Intel Integrated,1049088
+Asus,Gaming,15.6,8,Windows,2.5,1265.0,Full HD,No,No,No,Intel,2.8,i7,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Acer,Notebook,15.6,8,Windows,2.23,469.0,Full HD,No,No,No,AMD,2.2,Other,256,0,SSD,No,AMD,AMD Radeon,2073600
+HP,Notebook,13.3,8,Windows,1.16,1690.0,Full HD,No,No,No,Intel,2.3,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+Lenovo,Notebook,15.6,6,Windows,2.2,579.0,Full HD,No,No,No,Intel,2.5,i5,256,0,SSD,No,Intel,Intel Integrated,2073600
+HP,Notebook,14.0,4,Windows,1.64,684.0,Standard,No,No,No,Intel,2.4,i3,500,0,HDD,No,Intel,Intel Integrated,1049088
+Lenovo,Notebook,14.0,8,Windows,1.87,857.07,Full HD,No,Yes,No,Intel,2.5,i5,256,0,SSD,No,Nvidia,Other,2073600
+Lenovo,Notebook,15.6,4,Windows,1.85,449.0,Full HD,No,No,No,Intel,2.0,i3,1024,0,HDD,No,Intel,Intel Integrated,2073600
+Dell,Ultrabook,13.3,8,Windows,1.4,955.0,Full HD,No,Yes,No,Intel,1.8,i7,256,0,SSD,No,AMD,AMD Radeon,2073600
+Acer,Gaming,15.6,8,Linux,2.4,798.0,Full HD,No,No,No,Intel,2.5,i5,1024,0,HDD,No,Nvidia,NVIDIA GTX,2073600
+Asus,Gaming,15.6,8,Windows,2.3,1649.0,Full HD,No,Yes,No,Intel,2.5,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Lenovo,Ultrabook,14.0,8,Windows,1.32,1859.0,Full HD,No,No,No,Intel,2.7,i7,256,0,SSD,No,Intel,Intel Integrated,2073600
+Acer,Notebook,15.6,2,Chrome OS,2.19,199.0,Standard,No,No,No,Intel,1.5,Celeron,16,0,SSD,No,Intel,Intel Integrated,1049088
+Dell,Workstation,15.6,16,Windows,2.17,2338.0,Full HD,No,Yes,No,Intel,2.7,i7,512,0,SSD,No,Nvidia,NVIDIA Quadro,2073600
+Lenovo,2 in 1 Convertible,13.3,16,Windows,1.3,1499.0,Quad HD+,Yes,Yes,No,Intel,2.5,i7,512,0,SSD,No,Intel,Intel Integrated,5760000
+HP,Gaming,17.3,8,Windows,2.75,1399.0,Full HD,No,Yes,No,Intel,2.3,i5,128,1024,SSD,HDD,Nvidia,NVIDIA GTX,2073600
+Dell,Notebook,14.0,4,Windows,1.76,585.0,Standard,No,No,No,Intel,2.0,i3,500,0,HDD,No,Intel,Intel Integrated,1049088

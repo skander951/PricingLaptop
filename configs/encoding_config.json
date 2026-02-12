@@ -1,0 +1,82 @@
+{
+  "strategy": {
+    "binary": [
+      "Touchscreen",
+      "IPSpanel",
+      "RetinaDisplay"
+    ],
+    "onehot": [],
+    "target": [
+      "Company",
+      "CPU_model",
+      "TypeName",
+      "GPU_model",
+      "OS",
+      "CPU_company",
+      "GPU_company"
+    ],
+    "ordinal": [
+      "Screen",
+      "PrimaryStorageType",
+      "SecondaryStorageType"
+    ],
+    "numeric": [
+      "Inches",
+      "Ram",
+      "Weight",
+      "Price_euros",
+      "CPU_freq",
+      "PrimaryStorage",
+      "SecondaryStorage",
+      "ScreenArea"
+    ]
+  },
+  "train_shape": [
+    887,
+    21
+  ],
+  "eval_shape": [
+    190,
+    21
+  ],
+  "test_shape": [
+    191,
+    21
+  ],
+  "columns": [
+    "Company",
+    "TypeName",
+    "Inches",
+    "Ram",
+    "OS",
+    "Weight",
+    "Price_euros",
+    "Screen",
+    "Touchscreen",
+    "IPSpanel",
+    "RetinaDisplay",
+    "CPU_company",
+    "CPU_freq",
+    "CPU_model",
+    "PrimaryStorage",
+    "SecondaryStorage",
+    "PrimaryStorageType",
+    "SecondaryStorageType",
+    "GPU_company",
+    "GPU_model",
+    "ScreenArea"
+  ],
+  "target_column": "Price_euros",
+  "encoders": [
+    "label_Touchscreen",
+    "label_IPSpanel",
+    "label_RetinaDisplay",
+    "onehot",
+    "target",
+    "ordinal_Screen",
+    "ordinal_PrimaryStorageType",
+    "ordinal_SecondaryStorageType",
+    "scaler"
+  ],
+  "date": "2026-02-10 11:24:20"
+}
